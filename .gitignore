@@ -1,0 +1,24 @@
+# Source archive (contents already extracted into data/)
+*.zip
+
+# Local-only data (not shared)
+data/cache/
+data/external/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets / local settings
+.env
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
